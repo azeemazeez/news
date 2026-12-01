@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T01:01:12.779Z",
+  "stories": [
+    {
+      "intro": "Anthropic's crypto bombshell scrutinized",
+      "body": "Independent researchers have begun dissecting Anthropic's reported lattice cryptography breakthrough, with early assessments weighing whether it genuinely threatens the post-quantum encryption standards the world is racing to adopt. The leaked paper title alone has sent cryptographers scrambling to understand the",
+      "link_text": "implications for lattice-based security.",
+      "url": "https://cirg.org/statements/1/?dedupe",
+      "source": "CIRG"
+    },
+    {
+      "intro": "Covert strikes hit Somalia",
+      "body": "A joint UAE-US drone campaign in Somalia has reportedly killed civilians in a shadow war that has drawn little public scrutiny, raising fresh questions about accountability for secret operations against Islamic State affiliates across the",
+      "link_text": "Horn of Africa.",
+      "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Ebola's deadliest chapter",
+      "body": "The death toll in the Democratic Republic of Congo has surpassed 6,000 in what is now the country's worst-ever outbreak, overwhelming a fragile health system and reviving fears of regional spread across",
+      "link_text": "central Africa.",
+      "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak",
+      "source": "Al Jazeera"
+    },
+    {
+      "intro": "Nine nations launch defence bank",
+      "body": "A coalition has signed the charter for the world's first global defence bank, an unprecedented financial institution designed to fund military spending outside traditional channels and reshape how nations arm themselves in an era of",
+      "link_text": "rising geopolitical tension.",
+      "url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank",
+      "source": "Al Jazeera"
+    },
+    {
+      "intro": "Xi courts Kim",
+      "body": "China's Xi Jinping has invited North Korea's Kim Jong-un for a state visit, a rare and symbolically loaded gesture that signals a tightening of the Beijing-Pyongyang axis as both nations recalibrate their standing against the",
+      "link_text": "West.",
+      "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Machado calls expatriates home",
+      "body": "Venezuela's opposition leader has issued a dramatic plea to the country's eight million expatriates to return and help rebuild, a striking bid to mobilize the diaspora as the nation navigates a fragile political",
+      "link_text": "transition.",
+      "url": "https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "El Niño drowns the Andes",
+      "body": "A powerful El Niño has sent rivers overflowing across Peru and Ecuador, displacing communities and destroying farmland in a preview of the extreme weather patterns that climate scientists warn are becoming the",
+      "link_text": "new normal.",
+      "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Poland blocks abortion reform",
+      "body": "President Andrzej Duda's successor has vetoed a bid to ease some of Europe's strictest abortion restrictions, dashing hopes of reform and deepening the divide between Poland's liberal government and its conservative",
+      "link_text": "presidency.",
+      "url": "https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion",
+      "source": "Al Jazeera"
+    },
+    {
+      "intro": "Estonia seals the Russian border",
+      "body": "Estonia's shutdown of its frontier with Russia has split families and stranded relatives on either side, a human cost of hardening security that illustrates how the Baltic states are preparing for a prolonged standoff with",
+      "link_text": "Moscow.",
+      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo",
+      "source": "BBC News"
+    },
+    {
+      "intro": "Allies urge Ukraine restraint",
+      "body": "Germany and Italy have cautioned Kyiv against widening the war after Ukrainian strikes reached Libya and the Baltic, exposing growing unease within Europe about an escalation that could draw the continent deeper into",
+      "link_text": "direct confrontation.",
+      "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes",
+      "source": "Al Jazeera"
+    },
+    {
+      "intro": "Remote surgery reaches Nigeria",
+      "body": "Doctors are pioneering remote surgical techniques that could transform healthcare access across Nigeria, bringing specialist expertise to underserved regions and offering a glimpse of how telemedicine might leapfrog infrastructure gaps in the",
+      "link_text": "developing world.",
+      "url": "https://www.aljazeera.com/news/2026/12/1/how-remote-surgery-could-transform-access-to-healthcare-in-nigeria",
+      "source": "Al Jazeera"
+    },
+    {
+      "intro": "DART's lingering surprise",
+      "body": "New images reveal that NASA's asteroid-deflection test flattened half of Dimorphos and left behind an unexpected feature, deepening scientists' understanding of how humanity might one day steer a dangerous space rock away from",
+      "link_text": "a collision with Earth.",
+      "url": "https://www.livescience.com/space/asteroids/nasa-flattened-half-of-asteroid-dimorphos-and-left-a-big-surprise-in-space-long-awaited-images-reveal-space-photo-of-the-week",
+      "source": "Live Science"
+    },
+    {
+      "intro": "Firing squads return",
+      "body": "Defence Secretary Pete Hegseth is reviving execution by firing squad in the military justice system, and a look back at the last time the method was used reveals the grisly history behind a punishment many assumed had been",
+      "link_text": "consigned to the past.",
+      "url": "https://www.nytimes.com/2026/11/30/us/hegseth-army-firing-squad-execution-fort-hood.html",
+      "source": "New York Times"
+    },
+    {
+      "intro": "AI's 'tipping point' alarm",
+      "body": "Greater Manchester mayor Andy Burnham has warned that artificial intelligence is reaching a dangerous threshold and called for urgent new safeguards, joining a growing chorus of officials demanding international guardrails before the technology outpaces any ability to",
+      "link_text": "control it.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o",
+      "source": "BBC News"
+    },
+    {
+      "intro": "Sandpapergate, decoded by data",
+      "body": "Ball-tracking statistics are being used to reconstruct exactly what happened — and when — in cricket's notorious ball-tampering scandal, offering a forensic new lens on one of the sport's most damaging controversies and how analytics can expose",
+      "link_text": "on-field cheating.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o",
+      "source": "BBC Sport"
+    },
+    {
+      "intro": "'Slopaganda' captures the moment",
+      "body": "Oxford has named 'slopaganda' its word of the year, a term for the flood of low-quality AI-generated content now shaping online discourse — a linguistic marker of how deeply machine-made media has seeped into everyday",
+      "link_text": "culture.",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo",
+      "source": "BBC News"
+    }
+  ]
+}
