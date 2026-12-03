@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T01:01:21.492Z",
+  "stories": [
+    {
+      "intro": "NSA sounds quantum alarm",
+      "body": "The agency has advised an immediate transition to post-quantum cryptography, warning that today's encryption could be unravelled by future quantum machines and urging organizations to begin migrating their",
+      "link_text": "most sensitive systems now.",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "source": "NSA"
+    },
+    {
+      "intro": "Iran war edges closer",
+      "body": "Tehran struck ships and US drones in the Strait of Hormuz as Trump weighs his next move and Iran threatens to hit regional energy hubs, raising fears of a conflict that could send global",
+      "link_text": "oil prices surging.",
+      "url": "https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html",
+      "source": "New York Times"
+    },
+    {
+      "intro": "Nvidia chief faces Congress",
+      "body": "Jensen Huang testified before lawmakers over chip exports to China even as his company hosts its flagship GTC conference across town, with critics flagging a glaring contradiction in how he framed the risks of selling AI hardware to",
+      "link_text": "geopolitical rivals.",
+      "url": "https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html",
+      "source": "New York Times"
+    },
+    {
+      "intro": "Datacenters headed to orbit",
+      "body": "Nvidia is partnering with SpaceX to launch computing infrastructure into space, a startling bid to escape Earth's power and cooling constraints that could reshape where the AI boom's vast",
+      "link_text": "energy demands are met.",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "source": "Hacker News"
+    },
+    {
+      "intro": "Papua New Guinea says no",
+      "body": "In what locals call a defining moment for the Pacific, PNG has rejected Bougainville's bid for independence despite an overwhelming referendum vote, setting up a tense standoff over the region's long-promised",
+      "link_text": "path to statehood.",
+      "url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "China courts Kim Jong-un",
+      "body": "By rolling out the red carpet for North Korea's leader, Beijing is positioning itself as the world's indispensable mediator, sending a pointed signal to both Trump and Putin about who now holds leverage in",
+      "link_text": "East Asian diplomacy.",
+      "url": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Ebola vaccine trial begins",
+      "body": "Testing of a new Ebola vaccine has started in the Democratic Republic of Congo, where more than 6,000 people have died from the virus, offering fresh hope in a region repeatedly ravaged by",
+      "link_text": "recurring outbreaks.",
+      "url": "https://apnews.com/article/congo-ebola-vaccine-trial-a797cf92698c792ef9ad0a41538b4230",
+      "source": "Associated Press"
+    },
+    {
+      "intro": "Famine signs flashing red",
+      "body": "The UN warns that Somalia, South Sudan and Sudan are hurtling toward catastrophic hunger, with conflict and failing harvests pushing millions to the brink of a disaster that aid agencies say could become one of the century's worst",
+      "link_text": "humanitarian emergencies.",
+      "url": "https://www.aljazeera.com/news/2026/12/3/famine-signs-flashing-red-in-somalia-south-sudan-and-sudan-un-says",
+      "source": "Al Jazeera"
+    },
+    {
+      "intro": "Secret strikes hit Somalia",
+      "body": "Civilians were reportedly killed in a wave of covert US-UAE drone strikes in Somalia, exposing a shadowy campaign against Islamic State fighters that is unfolding largely beyond public",
+      "link_text": "scrutiny or accountability.",
+      "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Two women vie for UN",
+      "body": "For the first time, two women are front-runners to lead the United Nations, and their contrasting records on women's rights are drawing fresh scrutiny over what each would mean for the organization's",
+      "link_text": "future direction.",
+      "url": "https://www.aljazeera.com/news/2026/12/1/two-women-race-for-top-un-job-whats-their-track-record-on-womens-rights",
+      "source": "Al Jazeera"
+    },
+    {
+      "intro": "Britain bans ransom payments",
+      "body": "Hospitals, schools and power plants will be prohibited from paying hackers who hold their systems hostage, a bold attempt to make the UK a less lucrative target that could reshape the economics of",
+      "link_text": "global ransomware.",
+      "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo",
+      "source": "BBC News"
+    },
+    {
+      "intro": "Supreme Court weighs AR-15 bans",
+      "body": "Justices appeared skeptical of state bans on semiautomatic rifles during oral arguments, signaling a ruling that could sweep away restrictions in several states and redefine the limits of",
+      "link_text": "American gun control.",
+      "url": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html",
+      "source": "New York Times"
+    },
+    {
+      "intro": "Venezuela's diaspora summoned home",
+      "body": "Opposition leader María Corina Machado has urged the country's eight million expatriates to 'come home and help,' a striking call as she bets on mass return to tip the balance against the",
+      "link_text": "Maduro government.",
+      "url": "https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "La Scala drops blackface",
+      "body": "Milan's storied opera house will stage Verdi's Otello without blackface for the first time in its history, a landmark break with tradition that reignites debate over race and representation on the world's great",
+      "link_text": "operatic stages.",
+      "url": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Africa's 'eye' explained",
+      "body": "Scientists now believe the mysterious Richat Structure, a vast bullseye visible from space in the Sahara, may have formed during the breakup of an ancient supercontinent, offering clues to Earth's deep",
+      "link_text": "geological past.",
+      "url": "https://www.sciencealert.com/the-mysterious-eye-of-africa-may-have-roots-in-the-breakup-of-a-supercontinent",
+      "source": "ScienceAlert"
+    },
+    {
+      "intro": "African football crowns Hakimi",
+      "body": "Morocco and PSG star Achraf Hakimi was named African Player of the Year alongside Malawi's Temwa Chawinga, capping a breakout year for North African football ahead of a continent increasingly central to the",
+      "link_text": "global game.",
+      "url": "https://www.aljazeera.com/sports/2026/12/2/achraf-hakimi-temwa-chawinga-win-2026-african-player-of-the-year-awards",
+      "source": "Al Jazeera"
+    }
+  ]
+}
