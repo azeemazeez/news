@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T01:02:00.381Z",
+  "stories": [
+    {
+      "intro": "Bitcoin plunges on quantum fears",
+      "body": "Cryptocurrencies tumbled as investors grasped that advancing AI and quantum computing could one day crack the cryptographic foundations underpinning",
+      "link_text": "the entire digital currency system.",
+      "url": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
+      "source": "New York Times"
+    },
+    {
+      "intro": "Europe builds its own AI",
+      "body": "A continent-wide effort unveiled Prelude 9B, an open model developed under the OpenEuroLLM banner, as the EU bids to reduce reliance on American and Chinese systems and assert",
+      "link_text": "technological sovereignty in AI.",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "source": "Hacker News"
+    },
+    {
+      "intro": "DeepSeek runs on one card",
+      "body": "Researchers claim to have squeezed an unmodified 748-billion-parameter DeepSeek model onto a single consumer RTX 4090, a feat that hints at how rapidly the hardware barriers to",
+      "link_text": "running frontier models are falling.",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "source": "Hacker News"
+    },
+    {
+      "intro": "Nvidia subpoenaed over smuggling",
+      "body": "The Justice Department has demanded records from Nvidia as part of a probe into how its AI chips reached China, deepening legal peril for the company as its CEO faced",
+      "link_text": "a combative Senate grilling.",
+      "url": "https://abcnews.com/Politics/nvidia-subpoenaed-justice-department-part-investigation-alleged-china/story?id\\u003d138602407",
+      "source": "ABC News"
+    },
+    {
+      "intro": "Deadly unrest in Papua",
+      "body": "At least 38 people were killed in Indonesia's Papua region as protests tied to an independence anniversary turned violent, underscoring simmering separatist tensions across",
+      "link_text": "the restive western Pacific.",
+      "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Hezbollah protests shake Beirut",
+      "body": "Clashes erupted in the Lebanese capital for a third straight day as Hezbollah supporters took to the streets, raising fears of renewed instability in a country already strained by",
+      "link_text": "regional conflict and crisis.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/clashes-in-beirut-as-hezbollah-protests-enter-third-day?traffic_source=rss",
+      "source": "Al Jazeera"
+    },
+    {
+      "intro": "Nigeria jails journalists",
+      "body": "The detention of reporters under a sweeping cyberstalking law has triggered outrage from press-freedom groups, who see it as part of a wider crackdown on",
+      "link_text": "independent journalism in Africa.",
+      "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Venezuela's exile returns",
+      "body": "Opposition figure Edmundo Gonzalez has come back from exile, a dramatic gamble that sharpens the standoff with the government and signals a new phase in the struggle over",
+      "link_text": "Venezuela's contested future.",
+      "url": "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile?traffic_source=rss",
+      "source": "Al Jazeera"
+    },
+    {
+      "intro": "Gambia votes with marbles",
+      "body": "In a ritual found nowhere else on Earth, Gambians cast ballots by dropping marbles into drums, a system designed for a largely illiterate electorate that has become central to",
+      "link_text": "the nation's democratic identity.",
+      "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Gaia maps the galaxy",
+      "body": "Europe's Gaia space telescope has released its most detailed survey yet, charting billions of stars to reveal the structure, motion and hidden history of",
+      "link_text": "our Milky Way galaxy.",
+      "url": "https://apnews.com/article/gaia-telescope-milky-way-european-space-agency-42889bec400d26921e33048c1b4d2ffd",
+      "source": "Associated Press"
+    },
+    {
+      "intro": "Tardigrades' survival secret",
+      "body": "Scientists have uncovered the molecular trick that lets tardigrades survive total dehydration, a discovery that could point toward new ways to preserve",
+      "link_text": "cells, vaccines and tissues.",
+      "url": "https://www.nature.com/articles/d41586-026-03916-0",
+      "source": "Nature"
+    },
+    {
+      "intro": "China curbs robot love",
+      "body": "Beijing has proposed rules requiring an 'emotions kill switch' in robot companions, an unprecedented attempt to stop people forming deep attachments as AI partners grow more",
+      "link_text": "convincingly human.",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Drug gangs seize the Amazon",
+      "body": "A new report finds criminal organizations tightening their grip on the Brazilian Amazon, exploiting remote river networks to traffic drugs and accelerating",
+      "link_text": "deforestation and violence.",
+      "url": "https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Ozempic cuts cancer recurrence",
+      "body": "A new study links the blockbuster weight-loss drug to a lower risk of cancer returning after a common surgery, hinting at unexpected benefits that could reshape",
+      "link_text": "post-treatment care.",
+      "url": "https://www.foxnews.com/health/taking-ozempic-after-common-cancer-surgery-tied-lower-recurrence-risk",
+      "source": "Fox News"
+    },
+    {
+      "intro": "Louis pardoned by Trump",
+      "body": "Boxing legend Joe Louis received a posthumous pardon from Trump, closing a decades-old chapter and reviving debate over how America reckons with the treatment of",
+      "link_text": "its Black sporting heroes.",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC Sport"
+    },
+    {
+      "intro": "Private equity eyes youth sports",
+      "body": "California has opened an inquiry into multibillion-dollar private equity investment in youth sports, probing whether the rush of capital is pricing out families and distorting",
+      "link_text": "how children play games.",
+      "url": "https://www.theguardian.com/us-news/2026/nov/30/california-private-equity-youth-sports-investigation",
+      "source": "The Guardian"
+    }
+  ]
+}
