@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T01:01:08.418Z",
+  "stories": [
+    {
+      "intro": "A cryptographic earthquake",
+      "body": "Security researchers are scrambling after reports that the elliptic-curve standard ECC P-256, which secures much of the modern internet, may have been broken — prompting the NSA to urge an urgent transition to",
+      "link_text": "post-quantum cryptography.",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "source": "Schneier on Security"
+    },
+    {
+      "intro": "Did AI rediscover a secret",
+      "body": "A detailed technical writeup raises the tantalizing possibility that an AI model independently surfaced a cryptographic attack the NSA may have quietly known about since 2015, blurring the line between machine discovery and",
+      "link_text": "hidden institutional knowledge.",
+      "url": "https://an.dywa.ng/ecc.html",
+      "source": "Hacker News"
+    },
+    {
+      "intro": "China's AI-powered hack",
+      "body": "US officials say China used artificial intelligence to breach several federal agencies, a milestone that signals how machine learning is accelerating the scale and speed of state-sponsored",
+      "link_text": "cyber-espionage campaigns.",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
+      "source": "New York Times"
+    },
+    {
+      "intro": "Fatal blast at Sarov",
+      "body": "Five people were killed in an explosion at Russia's secretive Sarov nuclear research center, the historic heart of the country's atomic weapons program, raising fresh questions about safety at its most",
+      "link_text": "sensitive facilities.",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "intro": "Fighter jet down over Hormuz",
+      "body": "A US fighter jet was downed in the Strait of Hormuz and its pilot rescued, a dramatic escalation as the conflict with Iran widens and Yemen's Houthis target Riyadh for a third",
+      "link_text": "consecutive night.",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "intro": "Kim tours China",
+      "body": "North Korea's Kim Jong Un studied China's urban development as he wrapped up a rare state visit, a carefully staged display of warming ties that hints at Pyongyang's shifting economic and",
+      "link_text": "diplomatic calculations.",
+      "url": "https://apnews.com/article/china-north-korea-kim-xi-state-visit-a2bbabdf72223ad88f66108a53c8280b",
+      "source": "Associated Press"
+    },
+    {
+      "intro": "Vatican's abuse reckoning",
+      "body": "A landmark Vatican investigation has found that many nuns and friars in religious orders have suffered abuse at the hands of their own superiors, exposing a long-hidden crisis within the Church's",
+      "link_text": "monastic communities.",
+      "url": "https://www.pbs.org/newshour/world/vatican-finds-that-many-nuns-and-friars-in-religious-orders-have-been-abused-by-superiors",
+      "source": "PBS"
+    },
+    {
+      "intro": "Octopus brains defy biology",
+      "body": "Scientists have discovered that cephalopod brain expansion is driven by neurogenic organs located outside the central nervous system, overturning assumptions about how complex intelligence can",
+      "link_text": "evolve and develop.",
+      "url": "https://www.science.org/doi/10.1126/science.aee8374",
+      "source": "Science.org"
+    },
+    {
+      "intro": "Bolton heads to prison",
+      "body": "Former Trump national security adviser John Bolton was sentenced to six months for mishandling classified information, a striking downfall for one of Washington's most prominent",
+      "link_text": "foreign-policy hawks.",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
+      "source": "New York Times"
+    },
+    {
+      "intro": "Canada abandons climate pledge",
+      "body": "Prime Minister Mark Carney has ditched Canada's 2030 emissions target as the House passed a bill to fast-track infrastructure, a retreat that marks a significant shift in one of the world's wealthiest nations' climate",
+      "link_text": "commitments.",
+      "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "A fake call feeds the Kremlin",
+      "body": "A fabricated phone conversation between Emmanuel Macron and Manchester mayor Andy Burnham has become fuel for Russian disinformation, a case study in how deepfake-era propaganda is testing",
+      "link_text": "European democracies.",
+      "url": "https://www.politico.eu/article/fake-call-between-emmanuel-macron-andy-burnham-feeds-putin-propaganda-machine/",
+      "source": "POLITICO.eu"
+    },
+    {
+      "intro": "Leaflets over Havana",
+      "body": "A small plane dropped leaflets calling for the overthrow of Cuba's government over Havana, one of a series of mysterious flights unsettling the island and raising questions about who is behind the",
+      "link_text": "provocative incursions.",
+      "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+      "source": "New York Times"
+    },
+    {
+      "intro": "France returns 'human zoo' remains",
+      "body": "In what officials called a dark chapter, France has repatriated the remains of six Indigenous people once displayed in a Paris 'human zoo,' confronting a grim legacy of colonial-era",
+      "link_text": "racial exploitation.",
+      "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "The intellectual debt of AI",
+      "body": "As generative models answer questions without revealing why they work, a provocative essay argues we are accumulating a hidden 'intellectual debt' — knowledge that functions but that no one truly",
+      "link_text": "understands anymore.",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "source": "Noema Magazine"
+    },
+    {
+      "intro": "India's chess revolution",
+      "body": "As Javokhir Sindarov closes in on the world title after a nerve-searing Game 9 draw, the sport is witnessing how reigning champion Gukesh Dommaraju is inspiring a new generation of young Indian",
+      "link_text": "chess superheroes.",
+      "url": "https://www.theguardian.com/sport/2026/dec/04/world-chess-championship-2026-game-9-gukesh-sindarov-draw",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Relegate Manchester United",
+      "body": "In a provocative column, Barney Ronay argues the fallen giants should drop out of the Premier League entirely — a thought experiment about ownership, decline and what English football has",
+      "link_text": "lost and could regain.",
+      "url": "https://www.theguardian.com/football/2026/dec/04/manchester-united-premier-league-relegation-glazers-pochettino",
+      "source": "The Guardian"
+    }
+  ]
+}
