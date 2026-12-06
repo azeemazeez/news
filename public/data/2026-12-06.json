@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T01:01:20.064Z",
+  "stories": [
+    {
+      "intro": "China tested a space weapon",
+      "body": "A US official says Beijing has demonstrated a space-based weapon system, a milestone that raises the stakes in the growing orbital arms race between the superpowers and could reshape the rules of",
+      "link_text": "conflict beyond Earth.",
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html",
+      "source": "New York Times"
+    },
+    {
+      "intro": "Russia's record war losses",
+      "body": "Moscow is suffering its heaviest military casualties of the war even as Ukraine claws back territory, a reversal that complicates the Kremlin's narrative of inevitable",
+      "link_text": "advance in the east.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/russia-suffers-record-military-losses-as-ukraine-regains-ground",
+      "source": "Bloomberg"
+    },
+    {
+      "intro": "MI6 names Russia's shadow war",
+      "body": "In an unusually blunt address, the head of Britain's foreign intelligence service accused Russia of orchestrating sabotage, assassinations and cyber attacks across Europe, laying bare the scale of the Kremlin's",
+      "link_text": "covert campaign in the West.",
+      "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "intro": "Tankers ablaze in Hormuz",
+      "body": "Iran's Revolutionary Guard says five oil tankers caught fire in the Strait of Hormuz as the war widens, threatening the world's most critical oil chokepoint and sending tremors through global",
+      "link_text": "energy markets.",
+      "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+      "source": "Al Jazeera"
+    },
+    {
+      "intro": "Firing squad returns",
+      "body": "The US military executed Fort Hood shooter Nidal Hasan by firing squad, the first such execution in decades and a stark marker of a renewed and contentious embrace of",
+      "link_text": "capital punishment in America.",
+      "url": "https://www.nytimes.com/2026/12/05/us/nidal-hasan-fort-hood-shooter-execution-christa-pike.html",
+      "source": "New York Times"
+    },
+    {
+      "intro": "Venezuela's opposition leader returns",
+      "body": "Edmundo González has come back from exile after escaping Maduro's crackdown, a bold gamble that reignites the struggle over who legitimately won Venezuela's disputed",
+      "link_text": "presidential election.",
+      "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Israel's coalition cracks",
+      "body": "Gadi Eisenkot has promised to form a new Israeli government within a week, directly challenging Netanyahu and signaling a potential end to one of the most turbulent eras in the country's",
+      "link_text": "modern political history.",
+      "url": "https://www.france24.com/en/live-news/20261204-eisenkot-promises-new-israel-government-next-week-rejecting-netanyahu",
+      "source": "France 24"
+    },
+    {
+      "intro": "AI behind the crypto alarm",
+      "body": "OpenAI and Anthropic now say their own models surfaced the cryptographic discovery that prompted a US government encryption warning, a rare joint admission that blurs the line between machine capability and",
+      "link_text": "national security risk.",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "intro": "A quiet standards shift",
+      "body": "OpenSSH has moved to change its default key type away from the suspect curve, a subtle but telling signal that the industry is already scrambling to replace cryptography that may no longer be",
+      "link_text": "safe to trust.",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "source": "Hacker News"
+    },
+    {
+      "intro": "Nigeria's press under siege",
+      "body": "The detention of journalists under a sweeping cyberstalking law has sparked outrage, exposing how African governments are weaponizing digital legislation to silence",
+      "link_text": "investigative reporting.",
+      "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Marbles instead of ballots",
+      "body": "Gambian voters are preparing to cast their choices by dropping marbles into drums, a uniquely tactile electoral system designed decades ago to ensure fairness in a nation with high",
+      "link_text": "illiteracy rates.",
+      "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Kenya's conservation reckoning",
+      "body": "The arrest of a prominent wildlife reserve head over rhino deaths has ignited a fierce debate about Western-led conservation, land, and who truly holds power over Africa's",
+      "link_text": "protected landscapes.",
+      "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "China's EV price war crosses the sea",
+      "body": "Geely's boss warns that China's brutal electric vehicle price battle is about to hit Britain, a shift that could upend European carmakers and accelerate a reshaping of the global",
+      "link_text": "auto industry.",
+      "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "A supplement's hidden danger",
+      "body": "New research links the popular joint-pain supplement glucosamine to faster Alzheimer's progression, an unsettling finding for the millions who take it assuming it is entirely",
+      "link_text": "harmless.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+      "source": "Science Daily"
+    },
+    {
+      "intro": "Barbados honours the enslaved",
+      "body": "A new ancestral memorial pays tribute to the enslaved men, women and children of a colonial plantation, part of a broader Caribbean reckoning with the unhealed wounds of",
+      "link_text": "the slave trade.",
+      "url": "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Chess champion's war burden",
+      "body": "Elina Svitolina's raw, unraveling interview laid bare the psychological toll of competing at the top while her homeland Ukraine remains at war, a rare glimpse of how global conflict seeps into",
+      "link_text": "elite sport.",
+      "url": "https://www.theguardian.com/sport/2026/dec/05/elina-svitolina-gael-monfils-divorce-interview-ukraine-war",
+      "source": "The Guardian"
+    }
+  ]
+}
