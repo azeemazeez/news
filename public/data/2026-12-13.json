@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T01:01:12.490Z",
+  "stories": [
+    {
+      "intro": "Serbia's town-shattering blast",
+      "body": "A series of explosions at an explosives factory killed at least 11 people and injured more than 1,700, flattening homes as authorities refused to rule out",
+      "link_text": "sabotage as a possible cause.",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html",
+      "source": "New York Times"
+    },
+    {
+      "intro": "AI proves a major theorem",
+      "body": "OpenAI's math system has produced a claimed proof of the abc conjecture, one of the most notorious open problems in number theory, following an earlier proof of the Extended Riemann Hypothesis that",
+      "link_text": "passed formal Lean verification checks.",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "source": "Hacker News"
+    },
+    {
+      "intro": "Voyager's long-distance reboot",
+      "body": "After the 49-year-old probe fell silent billions of miles from Earth, NASA engineers resorted to the oldest trick in the book — power-cycling the spacecraft and hoping it would",
+      "link_text": "come back to life.",
+      "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+      "source": "Ars Technica"
+    },
+    {
+      "intro": "Image fraud in Alzheimer's research",
+      "body": "An independent investigator found re-used and manipulated images across foundational Alzheimer's papers, raising fresh doubts about work that has guided a generation of",
+      "link_text": "drug development and funding.",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "source": "Hacker News"
+    },
+    {
+      "intro": "Canada enters the spy game",
+      "body": "Ottawa is launching its first-ever foreign intelligence agency, a dramatic expansion of its espionage capabilities as it seeks to reduce reliance on allies and",
+      "link_text": "'determine its own destiny.'",
+      "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Britain bans an entire nationality",
+      "body": "In an unprecedented move, the Home Office barred all Eritreans from visiting the UK amid a standoff over migrant returns, prompting Asmara to furiously",
+      "link_text": "condemn the visa ban.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Germany rises against the AfD",
+      "body": "Tens of thousands marched in cities across Germany to protest the surging far-right party, a show of mass civic opposition as mainstream politics struggles to",
+      "link_text": "contain the AfD's rise.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss",
+      "source": "Al Jazeera"
+    },
+    {
+      "intro": "Chile sours on its new leader",
+      "body": "Months after winning in a landslide, far-right president José Antonio Kast faces rapidly collapsing public support, a cautionary tale about how quickly populist mandates can",
+      "link_text": "turn to disillusionment.",
+      "url": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "A state of emergency over AI",
+      "body": "Maryland's governor declared a state of emergency in response to a wave of AI-powered cyberattacks, a striking signal of how automated hacking is overwhelming",
+      "link_text": "government defenses and services.",
+      "url": "https://www.politico.com/news/2026/12/11/wes-moore-declares-state-of-emergency-in-response-to-ai-cyberattacks-01207252",
+      "source": "Politico"
+    },
+    {
+      "intro": "Nvidia moves to stop chip smuggling",
+      "body": "CEO Jensen Huang unveiled a sweeping plan to combat the diversion of restricted AI chips to banned markets, an acknowledgment that gray-market flows have become a serious",
+      "link_text": "geopolitical and enforcement problem.",
+      "url": "https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion",
+      "source": "Axios"
+    },
+    {
+      "intro": "RFK Jr. accused of hiding deaths",
+      "body": "The CDC finally reported all US measles deaths after the health secretary's team had deleted some from official data, as cases surpass 7,000 across 45 states amid",
+      "link_text": "the worst outbreak in decades.",
+      "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
+      "source": "Ars Technica"
+    },
+    {
+      "intro": "Netanyahu's exit stuns Israel",
+      "body": "Israelis held rival rallies for and against Gadi Eisenkot's new government as Trump weighed in, declaring 'it was time' for the longtime prime minister's",
+      "link_text": "departure from power.",
+      "url": "https://thehill.com/homenews/administration/6274013-donald-trump-benjamin-netanyahu-gadi-eisenkot-israel-election-reactio/",
+      "source": "The Hill"
+    },
+    {
+      "intro": "Kentucky defies the federal hemp ban",
+      "body": "Governor Andy Beshear signed an executive order nullifying the new federal hemp prohibition within his state, setting up a direct clash over who controls a fast-growing",
+      "link_text": "and legally murky industry.",
+      "url": "https://www.whas11.com/article/news/politics/beshear-signs-executive-order-negating-federal-hemp-ban-for-state-of-kentucky/417-284855e3-2eeb-45c2-b8b1-f27bddc41551",
+      "source": "WHAS11"
+    },
+    {
+      "intro": "Argentina's poverty rebound",
+      "body": "Despite early boasts of economic revival, poverty is rising again under President Milei, with ordinary Argentines reporting that austerity shock therapy 'is not",
+      "link_text": "getting better' for them.",
+      "url": "https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss",
+      "source": "Al Jazeera"
+    },
+    {
+      "intro": "A teenager wins chess's crown",
+      "body": "Javokhir Sindarov of Uzbekistan became world chess champion at a remarkably young age, instantly setting up anticipation for a showdown with the sport's enduring giant,",
+      "link_text": "Magnus Carlsen.",
+      "url": "https://www.theguardian.com/sport/2026/dec/12/javokhir-sindarov-magnus-carlsen-chess-match",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Fury and Joshua's anticlimax",
+      "body": "Anthony Joshua beat Tyson Fury on points in a long-awaited heavyweight grudge match that fell flat, closing an era of British boxing without the",
+      "link_text": "farewell the sport wanted.",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC Sport"
+    }
+  ]
+}
