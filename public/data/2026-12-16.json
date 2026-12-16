@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T01:01:15.970Z",
+  "stories": [
+    {
+      "intro": "AI outpaces human oversight",
+      "body": "Anthropic has warned that the moment when people can no longer meaningfully keep up with the speed and complexity of AI systems has already begun, raising profound questions about",
+      "link_text": "control and accountability.",
+      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "intro": "China controls the robots",
+      "body": "Even as the US dominates advanced chip design, a new analysis shows Beijing has quietly cornered the global supply chain for industrial robotics, a strategic chokehold that could reshape",
+      "link_text": "the next phase of manufacturing.",
+      "url": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
+      "source": "New York Times"
+    },
+    {
+      "intro": "Haiti's deadly crackdown",
+      "body": "Nearly 300 people were killed in a single security operation against gangs in the Carrefour district, a staggering death toll that underscores the collapse of order in",
+      "link_text": "Haiti's spiralling crisis.",
+      "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Venezuela frees prisoners",
+      "body": "President Maduro has announced a presidential pardon for more than 1,000 political prisoners, a surprise gesture whose motives and sincerity will be closely scrutinised amid rising",
+      "link_text": "pressure on Caracas.",
+      "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Somalia's airline returns",
+      "body": "Thirty-five years after civil war grounded the country's national carrier, Somali Airlines has taken to the skies again in a ceremony in Mogadishu, a potent symbol of",
+      "link_text": "fragile national recovery.",
+      "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "A bird vanishes forever",
+      "body": "The Eskimo curlew has become the first Canadian bird declared extinct in a century, a quiet milestone marking the loss of a species once abundant across",
+      "link_text": "North America's plains.",
+      "url": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Russia's AI recruitment scheme",
+      "body": "An investigation reveals how Russian operators deployed AI-generated lures to deceive foreigners into fighting in Ukraine, exposing a chilling new frontier in",
+      "link_text": "digital wartime manipulation.",
+      "url": "https://www.nytimes.com/2026/12/15/world/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html",
+      "source": "New York Times"
+    },
+    {
+      "intro": "EU targets AI firings",
+      "body": "Brussels is seeking to ban the use of artificial intelligence to discipline or dismiss employees, a landmark attempt to draw clear limits around algorithmic power in",
+      "link_text": "the workplace.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
+      "source": "Al Jazeera"
+    },
+    {
+      "intro": "Ambassador's Trump memo leaks",
+      "body": "Downing Street has launched an inquiry after a confidential memo from Britain's ambassador describing Donald Trump was leaked, an embarrassing breach that threatens to strain",
+      "link_text": "transatlantic relations.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "intro": "Sudan's war goes regional",
+      "body": "As Sudan's conflict grinds on, competing foreign backers are increasingly testing fragile regional alliances, raising the spectre of a wider proxy war across",
+      "link_text": "the Horn of Africa.",
+      "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
+      "source": "Al Jazeera"
+    },
+    {
+      "intro": "Rape epidemic in Congo",
+      "body": "Doctors report a surge in sexual violence across the DRC with survivors unable to find medical or psychological help, a humanitarian catastrophe deepening amid",
+      "link_text": "the country's ongoing conflict.",
+      "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Spain's ex-minister convicted",
+      "body": "A former Spanish interior minister has been sentenced to 12 years in a sweeping corruption case, a dramatic reckoning that reaches into the upper levels of",
+      "link_text": "the country's political establishment.",
+      "url": "https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss",
+      "source": "Al Jazeera"
+    },
+    {
+      "intro": "Turkey lands its F-35s",
+      "body": "Trump has said Erdogan's Turkey will finally receive the advanced fighter jets it was long denied, a significant shift at the G20 that could realign",
+      "link_text": "NATO's eastern flank.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20?traffic_source=rss",
+      "source": "Al Jazeera"
+    },
+    {
+      "intro": "Apple zero-day goes public",
+      "body": "A researcher has released details of an iOS zero-day vulnerability after Apple failed to respond, a risky disclosure that leaves millions of iPhone users exposed while highlighting tensions over",
+      "link_text": "responsible security reporting.",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "source": "Hacker News"
+    },
+    {
+      "intro": "ChatGPT takes your mouse",
+      "body": "OpenAI claims its new Skydive feature lets ChatGPT operate your computer faster than you can yourself, a leap in agentic AI that could transform — or unsettle — how we",
+      "link_text": "use our own machines.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source": "The Verge"
+    },
+    {
+      "intro": "Messi's unprecedented hat-trick",
+      "body": "Lionel Messi has become the first player ever to win three straight MLS MVP awards, cementing a late-career dominance that continues to reshape the profile of",
+      "link_text": "American soccer.",
+      "url": "https://www.theguardian.com/football/2026/dec/15/lionel-messi-mls-mvp",
+      "source": "The Guardian Sport"
+    }
+  ]
+}
