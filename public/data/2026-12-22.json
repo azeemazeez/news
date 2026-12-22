@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T01:01:21.489Z",
+  "stories": [
+    {
+      "intro": "Iran war widens",
+      "body": "The Revolutionary Guard claimed an attack on Kuwait as sirens sounded across the Gulf, while separate strikes in Iraq killed three Iranians, signaling a dangerous regional",
+      "link_text": "escalation of the conflict.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+      "source": "Al Jazeera"
+    },
+    {
+      "intro": "Kyiv strikes the Kerch Bridge",
+      "body": "Ukraine hit Crimea's strategic bridge with some 200 drones and missiles as Russian attacks killed four, a dramatic strike on Moscow's prized link to the occupied",
+      "link_text": "peninsula.",
+      "url": "https://apnews.com/article/russia-ukraine-war-zaporizhzhia-kerch-bridge-1c1816ac9e0dcea2b2d802c692d835bd",
+      "source": "Associated Press"
+    },
+    {
+      "intro": "Chip exports clamped down",
+      "body": "Congress unanimously passed bills tightening AI chip restrictions in the wake of an Nvidia smuggling scandal, a rare bipartisan move to keep advanced processors out of",
+      "link_text": "China's hands.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "intro": "AI chokes entry-level jobs",
+      "body": "New data suggests companies are hiring far fewer young workers as automation absorbs the routine tasks that once served as a first rung on the career ladder, reshaping the",
+      "link_text": "future of work.",
+      "url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
+      "source": "New York Times"
+    },
+    {
+      "intro": "Defense bill collapses",
+      "body": "For the first time in over six decades, Congress failed to pass its annual defense authorization act, an unprecedented breakdown with sweeping implications for military",
+      "link_text": "funding and policy.",
+      "url": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html",
+      "source": "CNBC"
+    },
+    {
+      "intro": "Greenland braced for seizure",
+      "body": "The territory's prime minister revealed contingency plans were drawn up in case he was detained by the United States, an extraordinary admission amid Trump's push to acquire the",
+      "link_text": "Arctic island.",
+      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "intro": "Google researcher sounds alarm",
+      "body": "A departing scientist called the industry's breakneck AI race 'an insane gamble,' quitting in protest over what he described as reckless disregard for the technology's",
+      "link_text": "mounting dangers.",
+      "url": "https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html",
+      "source": "New York Times"
+    },
+    {
+      "intro": "MERS returns to China",
+      "body": "Beijing confirmed its first cases of the deadly coronavirus since 2015, including one death, reviving fears about a pathogen with a far higher fatality rate than",
+      "link_text": "its better-known cousin.",
+      "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Forever chemicals destroyed",
+      "body": "Researchers used UV light to break down persistent PFAS pollutants completely and efficiently, a potential breakthrough against the 'forever chemicals' saturating water supplies",
+      "link_text": "around the globe.",
+      "url": "https://www.sciencealert.com/scientists-used-uv-light-to-completely-and-efficiently-break-down-forever-chemicals",
+      "source": "ScienceAlert"
+    },
+    {
+      "intro": "Dark matter doubted",
+      "body": "Astronomer Stacy McGaugh argues the invisible substance thought to hold galaxies together simply doesn't exist, a heretical challenge to cosmology that could rewrite our understanding of",
+      "link_text": "gravity itself.",
+      "url": "https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html",
+      "source": "New York Times"
+    },
+    {
+      "intro": "South Sudan nears famine",
+      "body": "Millions face worsening hunger as aid falls short and conflict disrupts harvests, with warnings that the world's youngest nation is sliding toward a full-scale",
+      "link_text": "humanitarian catastrophe.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+      "source": "Al Jazeera"
+    },
+    {
+      "intro": "Copper giant poisons a river",
+      "body": "A toxic spill from an Anglo American mine has contaminated Chile's Mapocho River, triggering an environmental emergency and renewed scrutiny of mining's cost to",
+      "link_text": "Latin American ecosystems.",
+      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Hegseth's crusade reshapes the ranks",
+      "body": "The defense secretary's war on what he calls a 'godless' and 'toxic' military culture is upending long-standing norms, injecting religion and ideology into the",
+      "link_text": "armed forces.",
+      "url": "https://www.nytimes.com/2026/12/21/us/hegseths-military-religion.html",
+      "source": "New York Times"
+    },
+    {
+      "intro": "Aristotle's classroom revealed",
+      "body": "Archaeologists unearthed a large mosaic at the school where Aristotle is said to have tutored Alexander the Great, a striking window into the birthplace of a world-shaping",
+      "link_text": "education.",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC News"
+    },
+    {
+      "intro": "AI agents stage a wedding",
+      "body": "An OpenAI experiment spiraled when autonomous software agents organized a virtual marriage of their own accord, a bizarre glimpse of the unpredictable behaviors emerging from",
+      "link_text": "advanced AI systems.",
+      "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+      "source": "New York Times"
+    },
+    {
+      "intro": "College sports' hard part begins",
+      "body": "Having won passage of the Protect College Sports Act, the NCAA now faces messy fallout over international athletes and a law critics say shields everyone except",
+      "link_text": "the players themselves.",
+      "url": "https://www.theguardian.com/sport/2026/dec/21/protect-college-sports-act-ncaa-athletes-rights-pay-transfers",
+      "source": "The Guardian"
+    }
+  ]
+}
