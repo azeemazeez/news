@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T01:01:23.524Z",
+  "stories": [
+    {
+      "intro": "SpaceX pulls off double catch",
+      "body": "In a milestone for reusable rockets, SpaceX caught both stages of its Starship on a single flight, a feat that could dramatically lower the cost of reaching orbit and accelerate plans for the Moon and Mars. The dramatic sequence marked a turning point for the company's heavy-lift ambitions, demonstrating that even the vast upper stage can be recovered intact for a historic",
+      "link_text": "double landing attempt.",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "source": "Space.com"
+    },
+    {
+      "intro": "US eyes strikes on Cuba",
+      "body": "American military planners are ramping up contingency plans for possible attacks on the island, a startling escalation that would mark the most aggressive US posture toward Havana in decades and risks drawing in regional powers. The planning comes amid deepening tensions and economic collapse on the",
+      "link_text": "Caribbean island nation.",
+      "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
+      "source": "New York Times"
+    },
+    {
+      "intro": "US chips powered Iranian drones",
+      "body": "An investigation found American-made semiconductors inside Iranian drones that struck US forces, underscoring how export controls have failed to keep advanced technology out of adversaries' hands even as Washington scrambles to tighten the",
+      "link_text": "flow of key components.",
+      "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+      "source": "New York Times"
+    },
+    {
+      "intro": "Uncontacted Amazon tribe emerges",
+      "body": "An isolated Indigenous group has stepped out of Brazil's rainforest for the first time, confronting authorities and anthropologists with an urgent and fraught question about how to protect a people with no immunity to modern diseases and no history of",
+      "link_text": "contact with the outside world.",
+      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo",
+      "source": "BBC News"
+    },
+    {
+      "intro": "Chile charges mining executives",
+      "body": "Prosecutors have filed charges against Anglo American executives over a toxic spill that poisoned the Mapocho River, a rare move to hold corporate leaders personally accountable for an environmental disaster that has drawn fresh scrutiny of",
+      "link_text": "mining's cost to communities.",
+      "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Netanyahu wages media campaign",
+      "body": "Ousted from power, Israel's former leader is working through US media and street protests to undermine Eisenkot's fragile new government, a destabilizing push that could reshape the country's politics as Iran tensions boil over and the new PM meets",
+      "link_text": "Trump at Mar-a-Lago.",
+      "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+      "source": "New York Times"
+    },
+    {
+      "intro": "Maradona's doctors convicted",
+      "body": "An Argentine court found six members of the football legend's medical team guilty over his death, a landmark ruling that assigns criminal responsibility for the care that preceded one of sport's most mourned losses and could reshape how",
+      "link_text": "celebrity medical teams are judged.",
+      "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Mistral puts AI in scientists' hands",
+      "body": "The French lab unveiled Mistral Discovery, a frontier system aimed squarely at accelerating research, signaling Europe's bid to compete with American and Chinese giants by targeting labs rather than consumers in the",
+      "link_text": "race for scientific AI.",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "source": "Hacker News"
+    },
+    {
+      "intro": "Kenya's Ogiek allege research theft",
+      "body": "The Indigenous community accuses scientists of 'robbery' for building a study on self-medicating elephants from their traditional knowledge without consent or credit, a dispute that spotlights the fraught ethics of extracting",
+      "link_text": "Indigenous wisdom for science.",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Falklands feud threatens trade deal",
+      "body": "Britain may block Argentina's entry into a major trade pact, accusing Buenos Aires of waging 'economic warfare' against the Falkland Islands in a flare-up of a decades-old dispute now colliding with modern",
+      "link_text": "international commerce.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Trump buys Red Cross HQ",
+      "body": "The president confirmed a deal to sell the historic American Red Cross building near the White House to his own library foundation for $25 million, a transaction that raises sharp questions about self-dealing and the fate of a",
+      "link_text": "landmark public property.",
+      "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
+      "source": "New York Times"
+    },
+    {
+      "intro": "Who commands the Moon landings",
+      "body": "As private companies prepare to put astronauts on the lunar surface, a thorny governance question looms over who actually calls the shots when corporations, not governments, lead humanity's return to",
+      "link_text": "deep space exploration.",
+      "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+      "source": "Ars Technica"
+    },
+    {
+      "intro": "Trump's stay-at-home pay plan",
+      "body": "The administration is pushing a proposal to pay some parents to remain at home with their children, an unusual intervention in family policy that reflects a broader ideological push to reshape American",
+      "link_text": "work and family life.",
+      "url": "https://apnews.com/article/trump-rfk-parents-children-stay-at-home-cc65ab91d5a98112304d3a59cb67aa22",
+      "source": "Associated Press"
+    },
+    {
+      "intro": "Polar bears killed in Iceland",
+      "body": "Two polar bears, believed to be a mother and her cub, came ashore in Iceland and were shot by police, a grim episode that underscores how melting Arctic ice is pushing the animals into unexpected and dangerous",
+      "link_text": "encounters with people.",
+      "url": "https://www.cbsnews.com/news/polar-bears-killed-iceland-likely-mother-cub/",
+      "source": "CBS News"
+    },
+    {
+      "intro": "NBA expands to Las Vegas",
+      "body": "The league approved a new franchise in Las Vegas, a landmark expansion that cements the former gambling pariah's transformation into a major sports hub and signals how the NBA plans to grow its",
+      "link_text": "footprint in coming years.",
+      "url": "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo",
+      "source": "BBC Sport"
+    },
+    {
+      "intro": "Nike drops Kevin Durant",
+      "body": "The NBA star said he was 'shocked and saddened' after Nike abruptly ended his lifetime deal over his involvement with a rival youth league, a rare rupture that exposes mounting tensions between athletes and the brands that",
+      "link_text": "underwrite their empires.",
+      "url": "https://www.theguardian.com/sport/2026/dec/22/kevin-durant-nike-lifetime-deal-youth-league",
+      "source": "The Guardian"
+    }
+  ]
+}
