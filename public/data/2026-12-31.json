@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T01:01:22.721Z",
+  "stories": [
+    {
+      "intro": "US strikes Havana",
+      "body": "A dramatic American military attack on Cuba has drawn global condemnation and defiance from President Díaz-Canel, who vowed the island will never 'kneel before the empire' even as back-channel talks reportedly begin between Rubio and Cuban officials. The world watches to see whether this escalates into a wider confrontation in the Americas or opens an unexpected diplomatic door, with leaders worldwide condemning the",
+      "link_text": "airstrikes on the island.",
+      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "War in the Gulf",
+      "body": "A dangerous new phase of conflict with Iran has seen tankers catch fire after striking mines in the Strait of Hormuz, threatening the world's most important oil chokepoint as Washington weighs further strikes. The risk of a broader regional war and a global energy shock looms over the",
+      "link_text": "burning Strait of Hormuz.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines",
+      "source": "Al Jazeera"
+    },
+    {
+      "intro": "Gemini code stolen",
+      "body": "Bloomberg reports a hacker breached Google's systems and made off with source code for its Gemini AI model, a striking theft that raises urgent questions about how securely the world's most valuable algorithms are being guarded as",
+      "link_text": "rivals and states race ahead.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+      "source": "Bloomberg"
+    },
+    {
+      "intro": "AI could break encryption",
+      "body": "The NSA has issued a rare public warning that advances in artificial intelligence pose a looming threat to the encryption protecting messaging, banking and essentially all private digital life, pushing forward a quiet but consequential",
+      "link_text": "scramble to secure our secrets.",
+      "url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
+      "source": "New York Times"
+    },
+    {
+      "intro": "A honeytrap in plain sight",
+      "body": "Chinese intelligence allegedly used a lawyer at a prominent US firm to target American diplomats with sexual entrapment, a startling case that reveals how espionage increasingly operates through trusted professional institutions rather than",
+      "link_text": "shadowy back alleys.",
+      "url": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
+      "source": "New York Times"
+    },
+    {
+      "intro": "Taiwan's quiet leverage",
+      "body": "Taiwan has warned the Trump administration that America's sweeping AI ambitions remain utterly dependent on the island's advanced chips, a pointed reminder of where real power sits in the global technology supply chain even as tensions with Beijing",
+      "link_text": "simmer over the strait.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-warns-trump-americas-ai-122854612.html",
+      "source": "Yahoo Finance"
+    },
+    {
+      "intro": "Building in disputed waters",
+      "body": "Satellite evidence shows China nearing completion of a new military runway in the contested South China Sea, cementing its grip on strategic waters and raising the stakes in a territorial dispute that draws in several of",
+      "link_text": "Asia's most anxious neighbors.",
+      "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Sudan's expanding war",
+      "body": "As fighting intensifies, Sudan has presented the UN with evidence of drone attacks launched from Ethiopia, drawing a neighboring state deeper into a catastrophic conflict whose shifting front lines around cities like Gadarif are reshaping",
+      "link_text": "the fate of the country.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks",
+      "source": "Al Jazeera"
+    },
+    {
+      "intro": "Jihadists surge in the Sahel",
+      "body": "Boko Haram killed 56 Chadian soldiers in one of the deadliest recent attacks, part of a broader resurgence of jihadist violence across the Lake Chad region that threatens to destabilize several fragile states at",
+      "link_text": "Africa's dangerous crossroads.",
+      "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Nigeria's hard times",
+      "body": "President Bola Tinubu — nicknamed 'T-Pain' by weary citizens — seeks re-election as economic hardship bites across Africa's most populous nation, a contest that will test whether painful reforms can survive",
+      "link_text": "a disillusioned electorate.",
+      "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "Record heat returns",
+      "body": "Global temperatures have climbed again as a record-breaking El Niño wreaks havoc across the Pacific, a sobering sign that the planet's warming is accelerating faster than many models predicted and intensifying",
+      "link_text": "extreme weather worldwide.",
+      "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+      "source": "The Guardian"
+    },
+    {
+      "intro": "A blood test for Alzheimer's",
+      "body": "A new study suggests a simple blood test can rival costly brain scans and invasive spinal taps in detecting Alzheimer's, a potential breakthrough that could make early diagnosis far more accessible to",
+      "link_text": "millions of ageing patients.",
+      "url": "https://www.foxnews.com/health/new-alzheimers-blood-test-rivals-costly-brain-scans-spinal-taps-study-suggests",
+      "source": "Fox News"
+    },
+    {
+      "intro": "Measles comeback",
+      "body": "US cases are surging toward 10,000 this year as vaccination rates slip, marking a dramatic reversal for a disease once declared eliminated and offering a cautionary tale about the cost of",
+      "link_text": "waning public trust in vaccines.",
+      "url": "https://apnews.com/article/measles-mmr-cdc-measles-elimination-d48665df8551fb851984aa677027004a",
+      "source": "Associated Press"
+    },
+    {
+      "intro": "Our vegetables are fading",
+      "body": "New analysis finds common vegetables are now roughly half as nutritious as they were sixty years ago, as declining soil quality and intensive farming quietly strip the nutritional value from the",
+      "link_text": "food on our plates.",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "source": "The Independent"
+    },
+    {
+      "intro": "Britain's fragile grid",
+      "body": "Rising costs and genuine fears of blackouts are exposing the strain on Britain's electricity system, a revealing look at the difficult balancing act every modern economy faces as it tries to keep",
+      "link_text": "the lights on.",
+      "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo",
+      "source": "BBC News"
+    },
+    {
+      "intro": "An 11-year-old chess trailblazer",
+      "body": "British prodigy Bodhana Sivanandan has broken new ground by reaching a world blitz final at just eleven, a remarkable milestone that signals a generational shift in the game and the rise of a potential",
+      "link_text": "future champion.",
+      "url": "https://www.theguardian.com/sport/2026/dec/30/bodhana-sivanandan-british-chess-prodigy-world-blitz-final",
+      "source": "The Guardian"
+    }
+  ]
+}
